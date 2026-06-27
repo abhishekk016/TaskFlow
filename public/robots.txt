@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /projects
+Disallow: /board
+Disallow: /analytics
+Disallow: /team
+Disallow: /calendar
+Disallow: /settings
+Disallow: /profile
